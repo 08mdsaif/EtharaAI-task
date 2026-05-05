@@ -1,4 +1,4 @@
-# 🚀 ProjectFlow — Team Task Manager
+# 🚀 Ethanra — Team Task Manager
 
 A full-stack MERN application for team project and task management with role-based access control.
 
