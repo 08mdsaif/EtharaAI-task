@@ -1,0 +1,14 @@
+# railway.toml — Railway deployment configuration
+[build]
+builder = "nixpacks"
+buildCommand = "cd client && npm install && npm run build && cd ../server && npm install"
+
+[deploy]
+startCommand = "cd server && node index.js"
+healthcheckPath = "/api/health"
+healthcheckTimeout = 30
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 3
+
+[[services]]
+name = "ethara"
